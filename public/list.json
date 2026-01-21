@@ -1,0 +1,121 @@
+[
+    {
+       "id": 1,
+       "name":"Story Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":0,
+        "content":"free",
+        "category":"Fiction Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },
+     {
+       "id": 2,
+       "name":"Comic Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":20,
+         "content":"free",
+        "category":"Graphic Novel",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },
+     {
+       "id": 3,
+       "name":"Funny Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":70,
+         "content":"free",
+        "category":"Fun Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },
+     {
+       "id": 4,
+       "name":"Children Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":75,
+         "content":"free",
+        "category":"Kids Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },
+     {
+       "id": 5,
+       "name":"Math Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":34,
+         "content":"Paid",
+        "category":"Study Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },
+     {
+       "id": 6,
+       "name":"Semester Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":50,
+         "content":"Paid",
+        "category":"College Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },
+     {
+       "id": 7,
+       "name":"StoryLine Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":21,
+         "content":"free",
+        "category":"Entertainment Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },{
+       "id": 8,
+       "name":" quiz Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":60,
+         "content":"Paid",
+        "category":"Exam Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },{
+       "id": 9,
+       "name":"Guide Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":98,
+         "content":"Paid",
+        "category":"Entertainment Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },{
+       "id": 10,
+       "name":"Authors Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":21,
+         "content":"Paid",
+        "category":"Luxury Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },{
+       "id": 11,
+       "name":"Luthien Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":81,
+         "content":"Paid",
+        "category":"Poetry Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    },{
+       "id": 12,
+       "name":"Strange Book",
+       "title":"A collection of UI components for building and testing user interfaces.",
+        "price":209,
+         "content":"free",
+        "category":"Food Book",
+        "image":"https://www.freepik.com/free-vector/realistic-colorful-composition-books_7264704.htm#from_element=cross_selling__vector"
+
+    }
+    
+    
+
+
+]
